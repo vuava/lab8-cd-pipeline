@@ -1,0 +1,4 @@
+Họ và tên: Vu A Va
+MSSV: DTC235180211
+Email: dtc235180211@ictu.edu.vn
+Bài thực hành: Lab 8 - Phát hành Liên tục (CD) — Docker & Jenkins CD Pipeline

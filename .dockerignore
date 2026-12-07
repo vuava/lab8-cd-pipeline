@@ -1,0 +1,8 @@
+.git
+.gitignore
+node_modules
+screenshots
+*.zip
+Lab8_HuongDan.md
+CI_vs_CD.md
+Dockerfile.fat
